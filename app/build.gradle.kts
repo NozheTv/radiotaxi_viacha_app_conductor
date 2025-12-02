@@ -43,6 +43,12 @@ dependencies {
     implementation(libs.material)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
+
+    implementation("com.android.volley:volley:1.2.1")
+// SDK Volley
+    implementation("com.mapbox.maps:android-ndk27:11.16.0")
+// SDK Mapbox
+
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
