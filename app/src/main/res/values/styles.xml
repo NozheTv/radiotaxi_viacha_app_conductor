@@ -8,7 +8,7 @@
 
     <style name="RoundedImage" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">150dp</item>
+        <item name="cornerSize">50%</item>
     </style>
     <!-- Estilo para los EditText -->
     <style name="CustomEditText">
